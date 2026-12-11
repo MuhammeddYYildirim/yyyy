@@ -1,0 +1,16 @@
+[project]
+name = "finansal-oran-analizi"
+version = "1.0.0"
+description = "Finansal Oran Analiz Aracı"
+requires-python = ">=3.10"
+dependencies = [
+  "flet"
+]
+
+[tool.flet]
+org = "com.pusula"
+product = "Finansal Analiz"
+company = "PUSULA"
+
+[tool.flet.app]
+path = "src"
